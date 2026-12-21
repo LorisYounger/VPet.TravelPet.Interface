@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>VPet.TravelPet.Interface</PackageId>
+    <Title>VPet.TravelPet.Interface</Title>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Authors>LorisYounger</Authors>
+    <Copyright>exLB.org</Copyright>
+    <Description>虚拟桌宠模拟器《旅行桌宠》DLC 的开源跨插件接口契约库（无 WPF 依赖）。用于第三方 MOD 接入旅行手机「其他软件」、旅行状态与控制、小屋与技能、更好旅行商店及零版银行。</Description>
+    <PackageProjectUrl>https://github.com/LorisYounger/VPet.TravelPet.Interface</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/LorisYounger/VPet.TravelPet.Interface</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>vpeticon.png</PackageIcon>
+    <PackageTags>VPet;TravelPet;MOD;Plugin;Interface</PackageTags>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
+    <None Include="README_en.md" Pack="true" PackagePath="/" />
+    <None Include="Mod Balance Rules.md" Pack="true" PackagePath="/" />
+    <None Include="LICENSE" Pack="true" PackagePath="/" />
+    <None Include="vpeticon.png" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+</Project>
